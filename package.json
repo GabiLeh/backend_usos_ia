@@ -27,5 +27,6 @@
   "bugs": {
     "url": "https://github.com/GabiLeh/backend_usos_ia/issues"
   },
-  "homepage": "https://github.com/GabiLeh/backend_usos_ia#readme"
+  "homepage": "https://github.com/GabiLeh/backend_usos_ia#readme",
+  "devDependencies": {}
 }

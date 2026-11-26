@@ -3,7 +3,7 @@ const con = require('../db')
 const cadastrar = (req, res) => {
     const { usuarioId, sistema, tipo, finalidade, tecnologia, nivelRisco, revisaoHumana } = req.body
     try {
-        const sql = 'INSERT INTO usoia (usuarioId, sistema, tipo, finalidade, tecnologia, nivelRisco, revisaoHumana) VALUES (?, ?, ?, ?, ?, ?);'
+        const sql = 'INSERT INTO usoia (usuarioId, sistema, tipo, finalidade, tecnologia, nivelRisco, revisaoHumana) VALUES (?, ?, ?, ?, ?, ?, ?);'
         con.query(sql, [usuarioId, sistema, tipo, finalidade, tecnologia, nivelRisco, revisaoHumana], (err, results) => {
             if (err) {
                 console.error(err)
@@ -11,7 +11,7 @@ const cadastrar = (req, res) => {
             } else {
                 const novousoia = req.body
                 novousoia.id = results.insertId
-                res.status(201).json({ message: 'Registro cadastrada com sucesso', event: novaocorrencia })
+                res.status(201).json({ message: 'Registro cadastrada com sucesso', event: novousoia })
             }
         })
     } catch (error) {

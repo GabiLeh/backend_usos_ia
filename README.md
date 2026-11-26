@@ -4,7 +4,7 @@
 Foi proposto na aula de pbe1 pelo professor Wellington (SENAI - SP) que fosse feito um sistema fictício para gerenciar o uso de I.A. na faculdade de Jaguariúna
 
 ## Diagrama de classes
-<img src="docs/der_uso_ia.png">
+<img src="docs/diagramadeclasses.png">
 
 ## Tecnologias
 * VS Code
@@ -33,9 +33,9 @@ Foi proposto na aula de pbe1 pelo professor Wellington (SENAI - SP) que fosse fe
 <h1>Listar Usuários</h1>
 <img src="docs/prints/usuarios.png">
 <h1>Listar Usos de I.A.</h1>
-<img src="docs/prints/ocorrencias.png">
+<img src="docs/prints/listarusoia.png">
 <h1>Resumo Usos de I.A.</h1>
-<img src="docs/prints/ocorrenciasresumo.png">
+<img src="docs/prints/resumousoia.png">
 <h1>Alterar Usuários</h1>
 <img src="docs/prints/alterar/usuariosalterar.png">
 <img src="docs/prints/alterar/alterarusuario.png">
@@ -44,10 +44,7 @@ Foi proposto na aula de pbe1 pelo professor Wellington (SENAI - SP) que fosse fe
 <img src="docs/prints/alterar/alterarocorrencia.png">
 <h1>Excluir Usuários</h1>
 <img src="docs/prints/excluir/usuariosexcluir.png">
-<h2>Se não apagar o evento correspondente ao usuário antes de tentar deletá-lo, irá dar o seguinte erro:</h2>
-<img src="docs/prints/excluir/excluirusuarioerro.png">
 <h1>Excluir Usos de I.A.</h1>
-<img src="docs/prints/excluir/ocorrenciaexcluir.png">
-<img src="docs/prints/excluir/excluirocorrencias.png">
+<img src="docs/prints/excluir/excluirusoia.png">
 
 </details>
