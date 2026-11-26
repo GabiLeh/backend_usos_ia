@@ -1,7 +1,7 @@
 {
   "name": "backend_usos_ia",
   "version": "1.0.0",
-  "description": "",
+  "description": "Foi proposto na aula de pbe1 pelo professor Wellington (SENAI - SP) que fosse feito um sistema fictício para gerenciar o uso de I.A. na faculdade de Jaguariúna",
   "main": "server.js",
   "directories": {
     "doc": "docs"
@@ -19,5 +19,13 @@
     "express": "^5.3.0",
     "mysql": "^2.18.1",
     "mysql2": "^3.24.6"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GabiLeh/backend_usos_ia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GabiLeh/backend_usos_ia/issues"
+  },
+  "homepage": "https://github.com/GabiLeh/backend_usos_ia#readme"
 }
